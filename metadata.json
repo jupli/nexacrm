@@ -1,0 +1,6 @@
+{
+  "name": "NexaCRM",
+  "description": "Multi-tenant SaaS CRM platform featuring real-time Google Sheets testing database synchronization, contact management, sales pipeline, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
